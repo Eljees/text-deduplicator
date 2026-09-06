@@ -1,0 +1,5 @@
+Local-first tools keep private data on your own machine and make behavior easier to inspect.
+
+Local first tools keep private data on your machine and make their behavior easy to inspect.
+
+Community documentation helps new contributors understand a project.
